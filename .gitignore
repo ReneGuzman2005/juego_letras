@@ -1,0 +1,21 @@
+﻿@"
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# NuGet
+packages/
+
+# IDE
+.idea/
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+"@ | Out-File -Encoding UTF8 .gitignore
